@@ -1,0 +1,519 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --purple-jovy:  #9449c4;
+    --red-jovy:     #f45d51;
+    --background:   #f6ebd1;
+    --blue-jovy:    #bfdae7; 
+    --Vino-jovy:    #722f37;
+}
+
+body {
+    font-family: 'segoe Ui', sans-serif;
+    line-height: 1.6;
+    color: var(--Vino-jovy);
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: white;
+    padding: 1rem 2rem;
+    z-index: 1000;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    background-image: linear-gradient(to top, rgba(0,0,0,0) 0%, rgba(17, 17,17,0.6) 100%) url('Jovy-logo.png');
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--Vino-jovy);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.hamburger {
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: var(--Vino-jovy);
+}
+
+.hero {
+    height: 139vh;
+    background:url(Jovy-logo.png)center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero::before {
+    content:'';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    width: 100%;
+    background: var(--blue-jovy);
+}
+
+.hero-content {
+    max-width: 800px;
+    padding: 2rem;
+    color: var(--Vino-jovy);
+    z-index: 2;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.cta-button {
+    padding: 0.8rem 2rem;
+    background: var(--blue-jovy);
+    color: var(--Vino-jovy);
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background: var(--blue-jovy);
+    color: var(--Vino-jovy);
+    border: 2px solid #000000;
+}
+
+section {
+    padding: 5px, 2rem;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    text-align: center;
+    color: var(--Vino-jovy);
+    margin-bottom: 2rem;
+    margin-top: 4rem;
+}
+
+.section-title-2 {
+    font-size: 2.5rem;
+    text-align: center;
+    color: var(--Vino-jovy);
+    margin-bottom: 3em;
+    margin-top: 2em;
+}
+
+.gallery-card {
+    padding: 1rem;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.stats {
+
+    background: white;
+    color: var(--Vino-jovy);
+}
+
+.stats-grid {
+    display: grid;
+    align-items: center;
+    grid-template-columns: repeat(auto-fit, minmax(150px ,1fr));
+    gap: 1rem;
+    margin-bottom: 5em;
+    margin-left: 5rem;
+    margin-right: 5rem;
+}
+
+.stat-item:hover {
+    transform: translateY(-5px);
+}
+
+.stat-item {
+    background: var(--Vino-jovy);
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.stat-icon {
+    font-size: 2rem;
+    color: var(--background);
+    margin-bottom: 0.5rem;
+}
+
+.stat-number {
+    color: var(--background);
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.stat-w {
+    color: var(--background);
+}
+
+.features {
+    background: var(--Vino-jovy);
+}
+
+.soso-img {
+    margin-top: -9em;
+    margin-bottom: 1em;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px ,1fr));
+    margin-bottom: 5rem;
+    gap: 1.7rem;
+    justify-content: center;
+    margin-left: 5rem;
+    margin-right: 5rem;
+}
+
+.feature-card {
+    background: var(--background);
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-icon {
+    font-size: 2.5rem;
+    color: var(--Vino-jovy);
+    gap: 2rem;
+}
+
+.products {
+    background: var(--purple-jovy);
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30px, 1fr));
+    gap: 2rem;
+}
+
+.products-card {
+    background: var(--background);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20xp rgba(0, 0, 0, 0.1);
+}
+
+.products-image {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+.products-content {
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.price {
+    font-size: 1.3rem;
+    color: #141414;
+    margin-bottom: 1rem;
+}
+
+.add-to-cart {
+    background-color: var(--primary-jovy);
+    color: #141414;
+    padding: 0.6rem 1.5rem;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.add-to-cart:hover {
+    background: var(--pink);
+}
+
+.contact {
+    background: var(--blue-jovy);
+    color: var(--Vino-jovy);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.contact-info h3 {
+    font-size: 30px;
+    color: var(--Vino-jovy);
+    margin-left: 150px;
+    margin-bottom: 1rem;
+    margin-top: -4rem;
+}
+
+.contact-info h4 {
+    font-size: 30px;
+    color: var(--Vino-jovy);
+    margin-left: 170px;
+    margin-bottom: 1rem;
+}
+
+.contact-info p {
+    color: var(--Vino-jovy);
+    margin-left: 170px;
+    margin-bottom: 1rem;
+}
+
+
+.contact-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px 1fr));
+    flex-direction: column;
+    gap: 1rem;
+    margin-right: 15rem;
+    margin-top: -5rem;
+}
+
+.contact-form input, textarea {
+    padding: 0.8rem;
+    border: none;
+    border-radius: 5px;
+    background: rgba(53, 45, 45, 0.1);
+}
+
+.contact-form input:focus, textarea:focus {
+    outline: none;
+    border-color: 1px solid  var(--Vino-jovy);
+}
+
+.submit-btn {
+    font-size: 1rem;
+    background: rgba(53, 45, 45, 0.1);
+    color: #141414;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 1rem;
+}
+
+footer {
+    background: var(--blue-jovy);
+    color: var(--Vino-jovy);
+    padding: 2rem;
+    text-align: center;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax)200px, 2fr;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.footer-section h4 {
+    color: var(--dark-jovy);
+    margin-bottom: 0.5rem;
+}
+
+.footer-section a {
+    color: var(--dark-jovy);
+    margin-right: 10px;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    color: var(--pink);
+}
+
+.social-icons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.social-icons a {
+    color: var(--dark-jovy);
+    font-size: 1.2rem;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.5s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+    .hamburger {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 1rem;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .about-grid, .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* =========================================
+   تعديلات الجوال (Responsive Design)
+   ========================================= */
+
+/* 1. جعل الصور مرنة لعدم الخروج عن الشاشة */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* 2. تحسينات عامة للهواتف */
+@media (max-width: 768px) {
+    
+    /* إصلاح القائمة العلوية */
+    .nav-container {
+        padding: 0 1rem;
+    }
+
+    /* إصلاح قسم الهيرو (الواجهة الرئيسية) */
+    .hero {
+        height: auto; /* إلغاء الارتفاع الثابت 139vh */
+        min-height: 100vh; /* جعلها تملأ الشاشة فقط */
+        padding-top: 100px; /* مسافة عشان القائمة المثبتة */
+    }
+
+    .hero h1 {
+        font-size: 2.5rem; /* تصغير الخط قليلاً */
+    }
+
+    /* إصلاح العناوين الكبيرة */
+    .section-title {
+        font-size: 2rem;
+        margin-bottom: 3rem; /* تقليل المسافة الكبيرة 10rem */
+    }
+
+    /* --- إصلاح قسم Contact (أهم جزء كان فيه مشاكل) --- */
+    .contact-grid {
+        display: flex;
+        flex-direction: column; /* ترتيب العناصر تحت بعض */
+        gap: 2rem;
+        padding: 1rem;
+    }
+
+    /* إزالة الهوامش الضخمة التي كانت تدفع النص خارج الشاشة */
+    .contact-info h3, 
+    .contact-info h4, 
+    .contact-info p {
+        margin-left: 0 !important; /* إلغاء الـ 150px */
+        margin-top: 0 !important;
+        text-align: center; /* توسيط النص للجوال */
+    }
+
+    .contact-form {
+        margin-right: 0 !important; /* إلغاء الـ 15rem */
+        margin-top: 0 !important;
+        width: 100%; /* جعل الفورم يأخذ كامل العرض */
+    }
+
+    /* --- تعديل السكرول اللانهائي للجوال --- */
+    /* تصغير حجم الكروت عشان تطلع أحلى في الجوال */
+    .feature-card, 
+    .stat-item {
+        flex: 0 0 200px; /* تصغير العرض من 300 إلى 200 */
+        padding: 1.5rem;
+    }
+    
+    .features-grid, 
+    .stats-grid {
+        gap: 1rem; /* تقليل المسافة بين الكروت */
+    }
+
+    /* --- إصلاح الفوتر --- */
+    .footer-content {
+        grid-template-columns: 1fr; /* جعل الفوتر عمود واحد */
+        text-align: center;
+    }
+}

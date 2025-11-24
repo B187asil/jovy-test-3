@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jovy</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/b609734c2a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo"><img src="imgs/Jovy-logo.png" alt=""></div>
+            <i class="fas fa-bars hamburger" onclick="toggleMenu()"></i>
+            <ul class="nav-links">
+                <li><a href="home">home</a></li>
+                <li><a href="about">about</a></li>
+                <li><a href="prodact">prodact</a></li>
+                <li><a href="cart">cart</a></li>
+                <li><a href="contact">contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <section class="hero" id="home"><img src="imgs/Jove-Background-5.png" alt="">
+        <div class="hero-content">
+            <h1>The only Cheesecake STICK!!</h1>
+            <p>Discover the art of Cheesecake</p>
+            <a href="#products" class="cta-button">Explore Our Cheesecake's</a>
+        </div>
+    </section>
+    
+    <section class="feature fade-in">
+        <div class="feature-conatiner"> <img class="soso-img" src="imgs/soso-amot-fekkk.png" alt="">
+            <div class="section-title">Why Choose Us</div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+                    <h3>Sustainable Sourcing</h3>
+                    <p>كمان هنا</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-fire-flame-curved"></i></div>
+                    <h3>Expert Jovying</h3>
+                    <p>كمان هنا</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-truck"></i></div>
+                    <h3>Delivery</h3>
+                    <p>كمان هنا</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats fade-in">
+        <div class="stats-conatiner">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-globe"></i></div>
+                    <div class="stat-number">0</div>
+                    <div class="stat-w">Countries</div>
+                </div>
+
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-fire"></i></div>
+                    <div class="stat-number">0</div>
+                    <div class="stat-w">Jovy Served</div>
+                </div>
+
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <div class="stat-number">0</div>
+                    <div  class="stat-w">Happy Customers</div>
+                </div>
+
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-award"></i></div>
+                    <div class="stat-number">0</div>
+                    <div class="stat-w">Awards Won</div>
+                </div>
+            </div>
+        </div>
+    </section> 
+
+    <section class="contact fade-in" id="contact">
+        <div class="container">
+            <h2 class="section-title-2">Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Call As To Deliver</h3>
+                    <p>Phone: (+966) 55 059 0589 </p>
+                    <h4>Reatch Us On</h4>
+                    <p>Phone: (Jovy's sup Number)  <br> Email: demo-sup@Jovy.ts</p>
+                </div>
+
+                <form class="contact-form" onsubmit="submitForm(event)" autocomplete="off">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="Email" placeholder="Your Email" required>
+                    <textarea rows="4" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>   
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Jovy</h4>
+                <P>كلام مهم</P>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="Home">Home</a>
+                <a href="Products">Products</a>
+                <a href="About">About</a>
+                <a href="Contact">Contact</a>
+            </div>
+        </div>
+
+        <div class="social-icons">
+            <a href="https://www.instagram.com/jovy_cheesecake/"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@jovy_cheesecake"><i class="fab fa-tiktok"></i></a>
+        </div>
+        <p>&copy; 2025 Jovy</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
